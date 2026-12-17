@@ -137,6 +137,12 @@ Android 原生插件当然可以自己拼 `GS v 0` 指令。它刻意不那么�
 - **插件下载**:本地版 / GitHub 最新 / TXT 版(安卓蓝牙常拒绝 `.tcl`,传 `tcl.txt` 没问题)
 - **服务更新**:检查 → 从 GitHub 更新,自动备份到 `backup/`
 
+## 截图
+
+![Web 界面 — 状态、打印控制和上传](screenshots/webui_en_1.png)
+![Web 界面 — 最近收到的 shot](screenshots/webui_en_2.png)
+![Web 界面 — 统计、插件下载和服务更新](screenshots/webui_en_3.png)
+
 ## 打印
 
 完整说明见 **[docs/PRINTING_zh.md](docs/PRINTING_zh.md)**。简表:

@@ -142,6 +142,12 @@ A packaged build behaves differently from a source run, in three ways worth know
 - **Plugin section**: local / GitHub / TXT version (Android often rejects `.tcl` over Bluetooth; `tcl.txt` transfers fine)
 - **Service update**: check → update from GitHub, with automatic backup to `backup/`
 
+## Screenshots
+
+![Web UI — status, print controls and upload](screenshots/webui_en_1.png)
+![Web UI — recently received shots](screenshots/webui_en_2.png)
+![Web UI — statistics, plugin download and service update](screenshots/webui_en_3.png)
+
 ## Printing
 
 See **[docs/PRINTING.md](docs/PRINTING.md)** for the full guide. In short:
