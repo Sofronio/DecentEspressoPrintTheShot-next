@@ -269,4 +269,4 @@ python3 tests/test_server.py
 
 ## License
 
-GPLv3, same as the original project. The bundled Noto Sans CJK font is under the SIL Open Font License 1.1 and is freely redistributable.
+GPL-3.0, same as the original project — see [LICENSE](LICENSE). The bundled Noto Sans CJK font is under the SIL Open Font License 1.1 and is freely redistributable.

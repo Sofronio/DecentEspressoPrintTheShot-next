@@ -264,4 +264,4 @@ python3 tests/test_server.py
 
 ## 许可证
 
-GPLv3,与原项目一致。内置的 Noto Sans CJK 字体采用 SIL Open Font License 1.1,可自由再分发。
+GPL-3.0,与原项目一致——见 [LICENSE](LICENSE)。内置的 Noto Sans CJK 字体采用 SIL Open Font License 1.1,可自由再分发。
