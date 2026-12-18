@@ -25,7 +25,7 @@ Beta 用 Pillow 在服务端画图,然后把生成的 PNG 送去打印。Next �
 
 ### 下载已构建的版本
 
-到 [Releases 页面](https://github.com/Sofronio/DecentEspressoPrintTheShot-next/releases)取对应平台的文件:
+到 [Releases 页面](https://github.com/decentespresso/DecentEspressoPrintTheShot-next/releases)取对应平台的文件:
 
 | 平台 | 文件 | 操作 |
 |---|---|---|

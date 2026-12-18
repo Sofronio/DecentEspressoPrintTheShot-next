@@ -25,7 +25,7 @@ The single most important consequence: **there is exactly one renderer**. macOS 
 
 ### Pre-built downloads
 
-Grab your platform's file from the [Releases page](https://github.com/Sofronio/DecentEspressoPrintTheShot-next/releases):
+Grab your platform's file from the [Releases page](https://github.com/decentespresso/DecentEspressoPrintTheShot-next/releases):
 
 | Platform | File | How to run |
 |---|---|---|

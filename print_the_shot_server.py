@@ -210,7 +210,7 @@ def resource_path(rel):
 # It caused no damage only because 1.6 sorts below the current version, leaving the
 # update button disabled — had that repository's version ever been bumped, this
 # would have downgraded users to v1.6.
-_REPO = "Sofronio/DecentEspressoPrintTheShot-next"
+_REPO = "decentespresso/DecentEspressoPrintTheShot-next"
 PLUGIN_GITHUB_URL = f"https://raw.githubusercontent.com/{_REPO}/main/plugin/plugin.tcl"
 
 # 自更新与「检查更新」现在都以**最新 release** 为准,而不是 main 分支。

@@ -97,7 +97,7 @@ public class AppServer implements MiniHttpServer.Handler {
      * by publish date.
      */
     private static final String GITHUB_API_RELEASES =
-            "https://api.github.com/repos/Sofronio/DecentEspressoPrintTheShot-next/releases?per_page=30";
+            "https://api.github.com/repos/decentespresso/DecentEspressoPrintTheShot-next/releases?per_page=30";
 
     /**
      * 查不到 latest 时的退路:整个 releases 列表页。
@@ -111,7 +111,7 @@ public class AppServer implements MiniHttpServer.Handler {
      * instead of being left with a dead end.
      */
     private static final String GITHUB_RELEASES_PAGE =
-            "https://github.com/Sofronio/DecentEspressoPrintTheShot-next/releases";
+            "https://github.com/decentespresso/DecentEspressoPrintTheShot-next/releases";
 
     private final Context ctx;
     private final ShotStore store;

@@ -1145,7 +1145,7 @@ let lastReleaseUrl = null;
 
 // 查不到 latest 时的退路,和服务端那份保持一致。
 // The fallback when latest cannot be fetched, matching the server's copy.
-const RELEASES_PAGE = 'https://github.com/Sofronio/DecentEspressoPrintTheShot-next/releases';
+const RELEASES_PAGE = 'https://github.com/decentespresso/DecentEspressoPrintTheShot-next/releases';
 
 // 用户点过「检查更新」没有。
 //
